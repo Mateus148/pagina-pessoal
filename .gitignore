@@ -1,0 +1,6 @@
+# Arquivos de sistema do macOS
+.DS_Store
+
+# Logs e dependências (úteis em projetos futuros)
+node_modules/
+*.log
