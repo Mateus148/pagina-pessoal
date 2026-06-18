@@ -114,6 +114,41 @@ h1 {
   font-size: 0.9rem;
 }
 
+/* ===== Cargo (role) ===== */
+.role {
+  margin-top: 0.6rem;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* ===== Espaço entre parágrafos ===== */
+.card p + p {
+  margin-top: 0.8rem;
+}
+
+/* ===== Lista de habilidades ===== */
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: var(--muted);
+}
+
+.list li {
+  padding-left: 1.4rem;
+  position: relative;
+}
+
+.list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
 /* ===== Rodapé ===== */
 .footer {
   text-align: center;
